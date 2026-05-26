@@ -9,6 +9,21 @@ A machine learning pipeline to detect fraudulent credit card transactions on a h
 | Logistic Regression | 0.974 | 0.90 | 0.07 |
 | **Random Forest** | **0.999** | **0.85** | **0.90** |
 
+### Class Distribution
+![Class Distribution](outputs/class_distribution.png)
+
+### ROC Curves
+![ROC Curves](outputs/roc_curves.png)
+
+### Confusion Matrices
+![Confusion Matrices](outputs/confusion_matrices.png)
+
+### Feature Importance
+![Feature Importance](outputs/feature_importance.png)
+
+### Precision vs Recall Threshold
+![Precision Recall Threshold](outputs/precision_recall_threshold.png)
+
 ## Key Concepts Demonstrated
 
 - **Class imbalance handling** – SMOTE (Synthetic Minority Over-sampling Technique) applied exclusively on the training set to avoid data leakage
