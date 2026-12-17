@@ -1,0 +1,7 @@
+# Dataset (download from Kaggle)
+data/
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
